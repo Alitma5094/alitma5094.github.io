@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block html_lang %}{{ article.lang }}{% endblock %}
+
+{% block title %}{{ SITENAME|striptags }} - {{ article.title|striptags }}{% endblock %}
+
+{% block head %}
+{{ super() }}
+
+{% if article.description %}
+<meta name="description" content="{{article.description}}" />
+{% endif %}
+
+{% for tag in article.tags %}
+<meta name="tags" content="{{tag}}" />
+{% endfor %}
+
+{% endblock %}
+
+{% block header %}
+<h2>~ / <a href="{{ SITEURL }}/">Home</a> / <a href="{{ SITEURL }}/{{ category.url }}/">{{ category.name }}</a> / <a
+        href="{{ SITEURL }}/{{ article.url }}/">{{ article.title }}</a>
+</h2>
+{% endblock header%}
+
+{% block content %}
+<article>
+    {{ article.content }}
+</article>
+{% endblock %}
