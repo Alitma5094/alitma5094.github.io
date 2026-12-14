@@ -12,11 +12,11 @@ ARCHIVES_SAVE_AS = ""
 AUTHOR_SAVE_AS = ""
 AUTHORS_SAVE_AS = ""
 CATEGORY_SAVE_AS = "{slug}.html"
-CATEGORY_URL = "{slug}/"
+CATEGORY_URL = "{slug}"
 CATEGORIES_SAVE_AS = ""
 TAGS_SAVE_AS = ""
 
-ARTICLE_URL = "{category}/{slug}/"
+ARTICLE_URL = "{category}/{slug}"
 ARTICLE_SAVE_AS = "{category}/{slug}.html"
 
 TIMEZONE = 'America/New_York'
