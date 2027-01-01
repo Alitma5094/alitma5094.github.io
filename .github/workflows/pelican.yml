@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 jobs:
   deploy:
-    uses: "getpelican/pelican/.github/workflows/github_pages.yml@d62405efd6cce66a0d57c1d1664a3847bb75ff05"
+    uses: "getpelican/pelican/.github/workflows/github_pages.yml@c0b49f66648fd9a8d037d715b22da492b356b76c"
     permissions:
       contents: "read"
       pages: "write"
